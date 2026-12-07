@@ -1,0 +1,149 @@
+Pokemon Blue Nuzlocke
+Started: 2026-12-07
+Caught: 3
+Missed: 0
+Lost: 0
+
+Journal:
+Pallet Town
+-Starter Pokemon
+--Bulbasaur - Lvl 5 - Gift - Frog
+-Rival Battle
+--Charmander - Lvl 5 - faint
+---1-Frog - Lvl up > 6
+Route 1 (no pokeballs)
+-wild pkmn
+--rattata - lvl 4 - faint
+---1-Frog - Lvl up > 7
+-wild pkmn
+--pidget - lvl 4 - faint
+---1-Frog
+Viridian City (no pokeballs)
+Route 1 (no pokeballs)
+Pallet Town (no pokeballs)
+Route 1 (no pokeballs)
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Frog
+Viridian City (no pokeballs)
+Route 1
+-wild pkmn
+--pidgey - lvl 3 - caught - Carl
+---1-Frog
+Viridian City
+Route 1
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl
+---2-Frog
+Viridian City
+Route 1
+-wild pkmn
+--pidgey - lvl 2 - faint
+---1-Carl - lvl up > 4
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl
+---2-Frog - lvl up > 8
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl
+---2-Frog
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl - lvl up > 5
+---2-Frog
+Viridian City
+Route 1
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl - lvl up > 6
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl - lvl up > 7
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl
+-wild pkmn
+--pidgey - lvl 2 - faint
+---1-Carl
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Carl
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Carl - lvl up > 8
+Viridian City
+Route 22
+-wild pkmn
+--nidoran(f) - lvl 4 - caught
+---1-Carl
+Viridan City
+Route 1
+
+
+
+Location - Pokemon - Caught lvl - Name - Caught - current lvl - status - stored
+Pallet Town - Bulbasaur - Lvl 5 - Frog - Gift - lvl 8 - alive - Party
+Viridian City - 
+Viridian Forest - 
+Victory Road - 
+Pewter City - 
+Mt Moon - 
+Cerulean City - 
+Cerulean Cave - 
+Power Plant - 
+Rock Tunnel - 
+Vermillion City -
+Diglett's Cave - 
+Lavender Town - 
+Pokemon Tower - 
+Celadon City - 
+Pokemon Mansion - 
+Fuchsia City - 
+Safari Zone Center - 
+Safari Zone Z1 - 
+Safari Zone Z2 - 
+Safari Zone Z3 - 
+Saffron City -
+Silph Co - 
+Seafoam Islands - 
+Cinnabar Island - 
+Route 1 - Pidgey - Lvl 3 - Carl - Caught - lvl 8 - alive - Party
+Route 2 - 
+Route 3 - 
+Route 4 - 
+Route 5 - 
+Route 6 - 
+Route 7 - 
+Route 8 - 
+Route 9 - 
+Route 10 - 
+Route 11 - 
+Route 12 - 
+Route 13 - 
+Route 14 - 
+Route 15 - 
+Route 16 - 
+Route 17 - 
+Route 18 - 
+Route 19 - 
+Route 20 - 
+Route 21 - 
+Route 22 - Nidoran(f) - Lvl 4 - Vic - Caught - lvl 4 - alive - Party
+Route 23 - 
+Route 24 - 
+Route 25 - 
+
+
+Graveyard
+Name - Pokemon - lvl - location - battle type - killer - killer lvl - epitaph
