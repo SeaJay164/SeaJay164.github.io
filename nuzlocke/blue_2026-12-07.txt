@@ -53,112 +53,155 @@ Route 1
 --pidgey - lvl 3 - caught - Carl
 ---1-Frog
 Viridian City
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 Route 1
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl
 ---2-Frog
+
 Viridian City
+
 Route 1
+
 -wild pkmn
 --pidgey - lvl 2 - faint
 ---1-Carl - lvl up > 4
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl
 ---2-Frog - lvl up > 8
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl
 ---2-Frog
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl - lvl up > 5
 ---2-Frog
+
 Viridian City
+
 Route 1
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl - lvl up > 6
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl - lvl up > 7
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl
+
 -wild pkmn
 --pidgey - lvl 2 - faint
 ---1-Carl
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Carl
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Carl - lvl up > 8
+
 Viridian City
+
 Route 22
+
 -wild pkmn
 --nidoran(f) - lvl 4 - caught
 ---1-Carl
 Viridan City
 Route 1
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Vic
 ---2-Frog
 ---3-Carl
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Vic
 ---2-Carl
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Vic - lvl up > 5
 ---2-Carl
+
 Viridian City
+
 Route 1
+
 -wild pkmn
 --pidgey - lvl 3 - faint
 ---1-Vic
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Vic - lvl up > 6
+
 Viridian City
+
 Route 22
+
 -wild pkmn
 --nidoran(f) - lvl 2 - faint
 ---1-Vic
+
 -wild pkmn
 --nidoran(f) - lvl 4 - faint
 ---1-Vic
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Vic - lvl up > 7
+
 Viridian City
+
 Route 22
+
 -wild pkmn
 --rattata - lvl 4 - run
 ---1-Carl
+
 -rival battle
 --Pidgey - lvl 9 - faint
 ---1-Carl - lvl up > 9
 --Charmander - lvl 8 - faint
 ---1-Vic
 ---2-Frog
+
 -wild pkmn
 --rattata - lvl 3 - run
 ---1-Carl
+
 Viridian City
+
 Route 2
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 -------------------------------------------------------------------------------------------------------------------
 
