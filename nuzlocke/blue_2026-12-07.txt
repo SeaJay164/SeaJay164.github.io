@@ -1,10 +1,32 @@
 Pokemon Blue Nuzlocke
 Started: 2026-12-07
+Trainer Name: SeaJay
+Rival Name: Jack
 Caught: 3
 Missed: 0
 Lost: 0
 
+-------------------------------------------------------------------------------------------------------------------
+
+Nuzlocke notes:
+Dupes clause
+Extra catches allowed for dex trading
+No hard level limit
+
+-------------------------------------------------------------------------------------------------------------------
+
+Journal key:
+Location
+-Encounter type
+--[X-]Opposing pokemon - level - end condition [- name if caught]
+---X-my pokemon [- level up note]
+
+* X = shift order
+
+-------------------------------------------------------------------------------------------------------------------
+
 Journal:
+2026-12-07
 Pallet Town
 -Starter Pokemon
 --Bulbasaur - Lvl 5 - Gift - Frog
@@ -89,8 +111,56 @@ Route 22
 ---1-Carl
 Viridan City
 Route 1
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Vic
+---2-Frog
+---3-Carl
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Vic
+---2-Carl
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Vic - lvl up > 5
+---2-Carl
+Viridian City
+Route 1
+-wild pkmn
+--pidgey - lvl 3 - faint
+---1-Vic
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Vic - lvl up > 6
+Viridian City
+Route 22
+-wild pkmn
+--nidoran(f) - lvl 2 - faint
+---1-Vic
+-wild pkmn
+--nidoran(f) - lvl 4 - faint
+---1-Vic
+-wild pkmn
+--rattata - lvl 3 - faint
+---1-Vic - lvl up > 7
+Viridian City
+Route 22
+-wild pkmn
+--rattata - lvl 4 - run
+---1-Carl
+-rival battle
+--Pidgey - lvl 9 - faint
+---1-Carl - lvl up > 9
+--Charmander - lvl 8 - faint
+---1-Vic
+---2-Frog
+-wild pkmn
+--rattata - lvl 3 - run
+---1-Carl
+Viridian City
+Route 3
 
-
+-------------------------------------------------------------------------------------------------------------------
 
 Location - Pokemon - Caught lvl - Name - Caught - current lvl - status - stored
 Pallet Town - Bulbasaur - Lvl 5 - Frog - Gift - lvl 8 - alive - Party
@@ -118,7 +188,7 @@ Saffron City -
 Silph Co - 
 Seafoam Islands - 
 Cinnabar Island - 
-Route 1 - Pidgey - Lvl 3 - Carl - Caught - lvl 8 - alive - Party
+Route 1 - Pidgey - Lvl 3 - Carl - Caught - lvl 9 - alive - Party
 Route 2 - 
 Route 3 - 
 Route 4 - 
@@ -139,11 +209,12 @@ Route 18 -
 Route 19 - 
 Route 20 - 
 Route 21 - 
-Route 22 - Nidoran(f) - Lvl 4 - Vic - Caught - lvl 4 - alive - Party
+Route 22 - Nidoran(f) - Lvl 4 - Vic - Caught - lvl 7 - alive - Party
 Route 23 - 
 Route 24 - 
 Route 25 - 
 
+-------------------------------------------------------------------------------------------------------------------
 
 Graveyard
-Name - Pokemon - lvl - location - battle type - killer - killer lvl - epitaph
+Name - Pokemon - lvl - location - encounter type - killer - killer lvl - epitaph
