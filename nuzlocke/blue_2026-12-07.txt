@@ -27,34 +27,49 @@ Location
 
 Journal:
 2026-12-07
+
 Pallet Town
+
 -Starter Pokemon
 --Bulbasaur - Lvl 5 - Gift - Frog
+
 -Rival Battle
 --Charmander - Lvl 5 - faint
 ---1-Frog - Lvl up > 6
+
 Route 1 (no pokeballs)
+
 -wild pkmn
 --rattata - lvl 4 - faint
 ---1-Frog - Lvl up > 7
+
 -wild pkmn
 --pidget - lvl 4 - faint
 ---1-Frog
+
 Viridian City (no pokeballs)
+
 Route 1 (no pokeballs)
+
 Pallet Town (no pokeballs)
+
 Route 1 (no pokeballs)
+
 -wild pkmn
 --rattata - lvl 3 - faint
 ---1-Frog
+
 Viridian City (no pokeballs)
+
 Route 1
+
 -wild pkmn
 --pidgey - lvl 3 - caught - Carl
 ---1-Frog
+
 Viridian City
 
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
 Route 1
 
 -wild pkmn
@@ -201,7 +216,6 @@ Route 22
 Viridian City
 
 Route 2
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 -------------------------------------------------------------------------------------------------------------------
 
